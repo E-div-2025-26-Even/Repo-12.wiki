@@ -44,8 +44,8 @@
 |            | Cost           | 6     | Some parts like DC motor and plastic frame reduce cost compared to datum |
 
 # 5.2 SELECTED DESIGN
-
-<img width="1280" height="982" alt="image" src="https://github.com/user-attachments/assets/f1d97c83-9ce3-4389-a2e2-90a49111cf4b" />
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/e3859f8e-6425-424a-8c67-5d16ebf9dd29" />
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/e3859f8e-6425-424a-8c67-5d16ebf9dd29" />
 
 # 5.3 PRODUCT ARCHITECTURE
 

@@ -50,7 +50,7 @@
 
 # 5.4 FUNCTION CLUSTERING
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/e3859f8e-6425-424a-8c67-5d16ebf9dd29" />
-# 5.5 SUBSYSTEM LIST
+#  5.5 SUBSYSTEM LIST
 
 | SL.NO | SUBSYSTEM         |
 |-------|-------------------|

@@ -53,10 +53,10 @@
 # 5.5 SUBSYSTEM LIST
  | SL.No | Subsystem|
  |-------|----------|
- |1|Fire Unit|
- |2|Processing Unit|
- |3|Mobility Unit|
- |4|Extinguishing Unit|
+ |1      |Fire Unit|
+ |2      |Processing Unit|
+ |3      |Mobility Unit|
+ |4      |Extinguishing Unit|
 
 # 5.6 INTERACTION BETWEEN SUBSYSTEMS
 ### 5.6.1

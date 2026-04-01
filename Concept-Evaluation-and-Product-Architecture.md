@@ -44,10 +44,45 @@
 |            | Cost           | 6     | Some parts like DC motor and plastic frame reduce cost compared to datum |
 
 # 5.2 SELECTED DESIGN
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/e3859f8e-6425-424a-8c67-5d16ebf9dd29" />
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/e3859f8e-6425-424a-8c67-5d16ebf9dd29" />
+
 
 # 5.3 PRODUCT ARCHITECTURE
 
 # 5.4 FUNCTION CLUSTERING
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/e3859f8e-6425-424a-8c67-5d16ebf9dd29" />
+# 5.5 SUBSYSTEM LIST
+ | SL.No | Subsystem|
+ |-------|----------|
+|1|Fire Unit|
+|2|Processing Unit|
+|3|Mobility Unit|
+|4|Extinguishing Unit|
 
+# 5.6 INTERACTION BETWEEN SUBSYSTEMS
+### 5.6.1
+|Subsystem 1|Subsystem 2|Subsystem 3| Subsystem 4|
+|-----------|-----------|-----------|------------|
+|Spatial|✅||✅|
+|Data|✅|✅|✅|
+|Material|||
+
+### 5.6.2 
+|Subsystem 2|Subsystem 1|Subsystem 3| Subsystem 4|
+|-----------|-----------|-----------|------------|
+|Spatial|✅|✅|✅|
+|Data|✅|✅|✅|
+|Material||||
+
+### 5.6.3 
+|Subsystem 3|Subsystem 1|Subsystem 2| Subsystem 4|
+|-----------|-----------|-----------|------------|
+|Spatial||✅|✅|
+|Data|✅|✅|✅|
+|Material||||
+
+### 5.6.4 
+|Subsystem 4|Subsystem 1|Subsystem 2| Subsystem 3|
+|-----------|-----------|-----------|------------|
+|Spatial||✅|✅|
+|Data|✅|✅|✅|
+|Material||||

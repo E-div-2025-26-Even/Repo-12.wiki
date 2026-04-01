@@ -50,13 +50,13 @@
 
 # 5.4 FUNCTION CLUSTERING
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/e3859f8e-6425-424a-8c67-5d16ebf9dd29" />
-# SUBSYSREM LIST
- | SL.No | Subsystem|
- |-------|----------|
- |1      |Fire Unit|
- |2      |Processing Unit|
- |3      |Mobility Unit|
- |4      |Extinguishing Unit|
+# 5.5 SUBSYSTEM LIST
+|SL.NO|SUBSYSTEM|
+|-----|---------|
+|1    |Fire Unit|
+|2    |Processing Unit|
+|3    |Mobility Unit|
+| 4   |Extinguishing Unit|
 
 # 5.6 INTERACTION BETWEEN SUBSYSTEMS
 ### 5.6.1

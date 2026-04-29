@@ -56,7 +56,7 @@
 <img width="714" height="654" alt="image" src="https://github.com/user-attachments/assets/5461ecd8-1527-434b-9bcf-3631c5afb539" />
 
 # 6.3 Circuit Diagram
-<img width="1600" height="849" alt="WhatsApp Image 2026-04-29 at 1 46 44 PM" src="https://github.com/user-attachments/assets/8bc459ca-511f-4233-909c-10a30c4079e6" />
+<img width="1543" height="691" alt="WhatsApp Image 2026-04-29 at 2 30 35 PM" src="https://github.com/user-attachments/assets/cc7be914-2b8e-4bcc-aafc-7cfb35521855" />
 
 # Flow chart
 <img width="1024" height="1536" alt="WhatsApp Image 2026-04-28 at 5 45 46 PM" src="https://github.com/user-attachments/assets/b8a76f15-c1ce-4290-8521-ad6cd2d78b2a" />
